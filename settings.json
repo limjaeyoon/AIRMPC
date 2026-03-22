@@ -1,0 +1,9 @@
+{
+  "input_device": 2,
+  "output_device": 3,
+  "sample_rate": 44100,
+  "blocksize": 128,
+  "latency": "low",
+  "monitor_enabled": true,
+  "monitor_gain": 0.8
+}
